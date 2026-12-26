@@ -27,6 +27,6 @@ Independent software engineering and data analytics studio led by **[Dipak Praja
 ### Connect
 
 - **Founder:** [Dipak Prajapati (@dipxcode)](https://github.com/dipxcode)
-- **Portfolio:** [dipak-prajapati.onrender.com](https://dipak-prajapati.onrender.com)
+- **Portfolio:** [dipak-prajapati.vercel.app](https://dipak-prajapati.vercel.app)
 - **LinkedIn:** [linkedin.com/in/dipak-prajapati](https://www.linkedin.com/in/dipak-prajapati)
-- **Email:** dipakoza022@gmail.com *(update to hello@arocend.com once domain email is active)*
+- **Email:** dipak.prajapati0201@gmail.com
